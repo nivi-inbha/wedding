@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nivi ❤️ Inbha · Wedding Reception · 11 March 2027</title>
+<meta name="description" content="Wedding reception of Nivi and Inbha, Thursday 11 March 2027, Saraswathi Mahal, Perumalmalai, Kangeyam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+Tamil:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kumkum:#7a1020;
+  --kumkum-deep:#4d0a15;
+  --turmeric:#e6b422;
+  --jasmine:#fbf7ee;
+  --leaf:#2f5d3a;
+  --ink:#2a1416;
+  --serif:"Cormorant Garamond","Noto Serif Tamil",Georgia,serif;
+  --tamil:"Noto Serif Tamil","Latha",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--jasmine);color:var(--ink);font-family:var(--serif);font-size:1.25rem;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--turmeric);outline-offset:3px}
+
+/* Hero */
+.hero{
+  min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:3rem 1.25rem;color:var(--jasmine);
+  background:
+    radial-gradient(circle at 1px 1px,rgba(230,180,34,.22) 1.5px,transparent 2px) 0 0/26px 26px,
+    linear-gradient(180deg,var(--kumkum) 0%,var(--kumkum-deep) 100%);
+  border-bottom:10px solid var(--turmeric);
+}
+.invite{font-size:clamp(1.2rem,4vw,1.6rem);font-style:italic;color:var(--turmeric);margin:0 0 1.5rem}
+h1{margin:0;font-weight:600;line-height:1.05;font-size:clamp(3rem,13vw,7.5rem)}
+h1 .weds{display:block;font-style:italic;font-weight:500;font-size:.4em;color:var(--turmeric);margin:.15em 0}
+.tamil-names{font-family:var(--tamil);font-size:clamp(1.1rem,4vw,1.6rem);margin:1.25rem 0 0;opacity:.9}
+.kolam{width:min(260px,60vw);margin:2rem 0 1.5rem;color:var(--turmeric)}
+.date{font-size:clamp(1.5rem,5vw,2.25rem);margin:0;font-weight:600}
+.day{font-family:var(--tamil);font-size:1rem;margin:.25rem 0 0;opacity:.85}
+
+/* Countdown */
+.count{display:flex;gap:.75rem;margin-top:2rem;justify-content:center;flex-wrap:wrap}
+.count div{min-width:4.5rem;font-variant-numeric:tabular-nums;padding:.6rem .5rem;border:1px solid rgba(230,180,34,.6);border-radius:.5rem}
+.count b{display:block;font-size:1.9rem;line-height:1.1;color:var(--turmeric)}
+.count span{font-size:.95rem}
+
+/* Details */
+main{max-width:62rem;margin:0 auto;padding:4rem 1.25rem}
+.grid{display:grid;gap:2.5rem;grid-template-columns:1fr}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}
+h2{margin:0 0 .5rem;font-size:1.8rem;color:var(--kumkum);border-bottom:3px solid var(--turmeric);display:inline-block;padding-bottom:.15rem}
+.grid p{margin:.5rem 0 0}
+.grid a{color:var(--kumkum);font-weight:600}
+.blessing{text-align:center;font-size:1.4rem;font-style:italic;margin:4rem 0 0;color:var(--kumkum)}
+
+/* Footer */
+footer{background:var(--leaf);color:var(--jasmine);text-align:center;padding:1.5rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom));font-size:1.1rem}
+footer strong{color:var(--turmeric)}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <p class="invite">Wedding Reception</p>
+  <h1>Nivi <span class="weds">weds</span> Inbha</h1>
+  <p class="tamil-names">நிவி &amp; இன்பா</p>
+
+  <svg class="kolam" viewBox="0 0 260 30" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+    <path d="M10 15h95M155 15h95"/>
+    <path d="M130 3l12 12-12 12-12-12z"/>
+    <circle cx="130" cy="15" r="3" fill="currentColor"/>
+    <circle cx="112" cy="15" r="2" fill="currentColor"/><circle cx="148" cy="15" r="2" fill="currentColor"/>
+  </svg>
+
+  <p class="date">11 March 2027</p>
+  <p class="day">வியாழக்கிழமை · Thursday</p>
+
+  <div class="count" id="count" aria-live="off">
+    <div><b id="d">–</b><span>days</span></div>
+    <div><b id="h">–</b><span>hours</span></div>
+    <div><b id="m">–</b><span>minutes</span></div>
+    <div><b id="s">–</b><span>seconds</span></div>
+  </div>
+</header>
+
+<main>
+  <div class="grid">
+    <section>
+      <h2>Venue</h2>
+      <p>Saraswathi Mahal<br>Perumalmalai, Kangeyam</p>
+      <p><a href="https://share.google/8xroOzJOobpOjyoR9" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </section>
+    <section>
+      <h2>Schedule</h2>
+      <p>Thursday, 11 March 2027<br>Reception: 12 pm to 3 pm</p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p><a href="tel:+918610080010">8610080010</a></p>
+    </section>
+  </div>
+  <p class="blessing">Your presence and blessings will make us happy.</p>
+</main>
+
+<footer>
+  <strong>This page is under construction.</strong> More details will be added soon.
+</footer>
+
+<script>
+(function(){
+  var target=new Date("2027-03-11T12:00:00+05:30").getTime();
+  function pad(n){return String(n)}
+  function tick(){
+    var diff=target-Date.now();
+    if(diff<0){document.getElementById("count").hidden=true;return}
+    document.getElementById("d").textContent=pad(Math.floor(diff/864e5));
+    document.getElementById("h").textContent=pad(Math.floor(diff%864e5/36e5));
+    document.getElementById("m").textContent=pad(Math.floor(diff%36e5/6e4));
+    document.getElementById("s").textContent=pad(Math.floor(diff%6e4/1e3));
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
